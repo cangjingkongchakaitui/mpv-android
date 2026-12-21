@@ -68,7 +68,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install autoconf pkgconf libtool ninja-build cmake python3-pip gperf nasm patch ant
-          sudo pip3 install meson
+          sudo pip3 install meson==1.12.1
 
       - name: Download or build deps
         run: |
